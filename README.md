@@ -5,7 +5,7 @@ Grinding algorithms \& data structures, one problem at a time.
 
 Started on: 20th August 2026  
 <br>
-Total solved: 126  
+Total solved: 127  
 Last push: 28-11-2026  
 
 
